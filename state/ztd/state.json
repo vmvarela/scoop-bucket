@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "package": "ztd",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "architectures": {
     "64bit": {
-      "version": "0.4.1",
-      "sha256": "2acba49937b114ae7ca3c46fc43a95e3eb2d0f419d28254578451379a950a4b3",
+      "version": "0.4.2",
+      "sha256": "bcc69e0cabab7023c4c9d33cba6e8cb8528a027085084feaa22e36c0ab8352ea",
       "asset": "ztd-x86_64-windows.exe"
     },
     "32bit": {
-      "version": "0.4.1",
-      "sha256": "77d39f58dc2662828baac9b16f7e95be4f695eadf9f48191e56a186811789333",
+      "version": "0.4.2",
+      "sha256": "7633a6c9daf28eb10fd842d40e87b5ab691666194c83873459b9c5107449e1fb",
       "asset": "ztd-x86-windows.exe"
     },
     "arm64": {
-      "version": "0.4.1",
-      "sha256": "a9f88994bdc486c3e8cffe0ec995c1552a7a7e9c0dcabca12ae13b1d3cb2f60f",
+      "version": "0.4.2",
+      "sha256": "74d8dfc516cd593051c34807a9f367d024a5efdce1e4b069bd13fe6ce811c5fe",
       "asset": "ztd-aarch64-windows.exe"
     }
   }
