@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "package": "sql-pipe",
-  "version": "0.27.1",
+  "version": "0.28.0",
   "architectures": {
     "64bit": {
-      "version": "0.27.1",
-      "sha256": "3f9ffacfa1cad110e26dd509117fa88d1eb38cc91ecb5d4dbce2484170c70e28",
+      "version": "0.28.0",
+      "sha256": "f721a8c5afab8b814d3895138d562f196dfecfedde490d7d61966ed338d0d87c",
       "asset": "sql-pipe-x86_64-windows.exe"
     },
     "32bit": {
-      "version": "0.27.1",
-      "sha256": "e8d2689ad3378c8f08675b74989ad08fd26dd402678dd9b382a87371b2dc5a8e",
+      "version": "0.28.0",
+      "sha256": "b1f1e3f9e6aea13df6ca2184fce175e80cd7eb94da58220a941476611a21695a",
       "asset": "sql-pipe-x86-windows.exe"
     },
     "arm64": {
-      "version": "0.27.1",
-      "sha256": "2e4f47a74ccb2319ea3f04bb303e04fa534f2670b80f9c9b76c6d5675a5bbb9f",
+      "version": "0.28.0",
+      "sha256": "1d79cd759508d76dda9273775721add43505fea0e2d501e7e28e4c700d4e85f5",
       "asset": "sql-pipe-aarch64-windows.exe"
     }
   }

@@ -1,20 +1,20 @@
 {
-    "version": "0.27.1",
+    "version": "0.28.0",
     "description": "Read CSV from stdin, query with SQL, write CSV to stdout",
     "homepage": "https://github.com/vmvarela/sql-pipe",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.27.1/sql-pipe-x86_64-windows.exe#/sql-pipe.exe",
-            "hash": "3f9ffacfa1cad110e26dd509117fa88d1eb38cc91ecb5d4dbce2484170c70e28"
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.28.0/sql-pipe-x86_64-windows.exe#/sql-pipe.exe",
+            "hash": "f721a8c5afab8b814d3895138d562f196dfecfedde490d7d61966ed338d0d87c"
         },
         "32bit": {
-            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.27.1/sql-pipe-x86-windows.exe#/sql-pipe.exe",
-            "hash": "e8d2689ad3378c8f08675b74989ad08fd26dd402678dd9b382a87371b2dc5a8e"
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.28.0/sql-pipe-x86-windows.exe#/sql-pipe.exe",
+            "hash": "b1f1e3f9e6aea13df6ca2184fce175e80cd7eb94da58220a941476611a21695a"
         },
         "arm64": {
-            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.27.1/sql-pipe-aarch64-windows.exe#/sql-pipe.exe",
-            "hash": "2e4f47a74ccb2319ea3f04bb303e04fa534f2670b80f9c9b76c6d5675a5bbb9f"
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.28.0/sql-pipe-aarch64-windows.exe#/sql-pipe.exe",
+            "hash": "1d79cd759508d76dda9273775721add43505fea0e2d501e7e28e4c700d4e85f5"
         }
     },
     "bin": "sql-pipe.exe",
